@@ -1,0 +1,11 @@
+# Mi archivo de secretos
+appsettings.development.json
+appsettings.Development.json
+
+# Carpetas ocultas y de caché de Visual Studio
+.vs/
+*.user
+
+# Carpetas de compilación de .NET (pesan mucho y no se suben)
+bin/
+obj/

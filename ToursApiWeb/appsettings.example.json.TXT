@@ -1,0 +1,19 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "TU_CONEXION_AQUI",
+	"Logging": {
+  "LogLevel": {
+    "Default": "Information",
+    "Microsoft.AspNetCore": "Warning"
+  }
+}
+    "llavejwt": "TU_LLAVE_AQUI",
+    "AWS": {
+	"Profile": "default",
+	"Region": "eu-north-1",
+      "AccessKey": "TU_ACCESS_KEY",
+      "SecretKey": "TU_SECRET_KEY",
+"Bucket": "mis-tours-virtuales"
+    }
+  }
+}
